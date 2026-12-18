@@ -4,7 +4,8 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 data class Question(val text: String, val options: List<String>, val answer: Int, val level: Int)
-data class MemoryObject(val name: String, val prompt: String, val image: String)
+/** [credito]: autor y licencia de la foto cuando no es propia (p. ej. Wikimedia Commons). */
+data class MemoryObject(val name: String, val prompt: String, val image: String, val credito: String = "")
 data class Craft(val title: String, val materials: String, val steps: List<String>)
 data class Story(val title: String, val body: String, val questions: List<Question>)
 data class Design(val name: String, val petals: Int, val rings: Int)
@@ -65,7 +66,7 @@ class Catalog(
         fun parse(text: String): Catalog {
             val j = JSONObject(text)
             return Catalog(
-                objects = j.getJSONArray("objects").map { MemoryObject(it.getString("name"), it.getString("prompt"), it.getString("image")) },
+                objects = j.getJSONArray("objects").map { MemoryObject(it.getString("name"), it.getString("prompt"), it.getString("image"), it.optString("credito")) },
                 language = j.getJSONArray("language").map(::question),
                 logic = j.getJSONArray("logic").map(::question),
                 crafts = j.getJSONArray("crafts").map { Craft(it.getString("title"), it.getString("materials"), it.getJSONArray("steps").strings()) },

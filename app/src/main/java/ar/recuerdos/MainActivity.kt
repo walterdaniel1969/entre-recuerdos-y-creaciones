@@ -156,7 +156,7 @@ private fun Navegacion(vm: AppViewModel, snackbar: SnackbarHostState) {
         composable(Rutas.HISTORIAL, listOf(navArgument("id") { type = NavType.StringType })) { e ->
             Protegido(coordinador, nav) { HistorialScreen(vm, snackbar, e.arguments!!.getString("id")!!, onBack = atras) }
         }
-        composable(Rutas.PLAN) { Protegido(coordinador, nav) { PlanScreen(snackbar, onBack = atras) } }
+        composable(Rutas.PLAN) { Protegido(coordinador, nav) { PlanScreen(vm.catalog, snackbar, onBack = atras) } }
     }
 }
 

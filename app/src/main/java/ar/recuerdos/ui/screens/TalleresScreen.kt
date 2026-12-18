@@ -173,7 +173,7 @@ const val ESTRATEGIAS = "Estrategias: dar opciones, hablar despacio, ofrecer pis
     "ni comparar rendimientos. Usar alias y pedir permiso antes de compartir creaciones."
 
 @Composable
-fun PlanScreen(snackbar: SnackbarHostState, onBack: () -> Unit) {
+fun PlanScreen(catalog: ar.recuerdos.data.Catalog, snackbar: SnackbarHostState, onBack: () -> Unit) {
     Pantalla("Plan del taller", onBack, snackbar) {
         Tarjeta(Modifier.fillMaxWidth(), tono = tonos[1]) {
             Titulo("Organización")
@@ -200,5 +200,16 @@ fun PlanScreen(snackbar: SnackbarHostState, onBack: () -> Unit) {
             "Fuentes de consulta: National Institute on Aging (nia.nih.gov/health/brain-health) e INAPAM (gob.mx/inapam).",
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+        // Las licencias CC BY / CC BY-SA exigen nombrar al autor de cada foto.
+        val creditos = catalog.objects.filter { it.credito.isNotBlank() }
+        if (creditos.isNotEmpty()) {
+            Titulo("Créditos de las fotos")
+            Text("Fotos de Wikimedia Commons, usadas según su licencia libre:",
+                style = MaterialTheme.typography.bodyMedium)
+            creditos.forEach {
+                Text("• ${it.name}: ${it.credito}", style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
     }
 }
