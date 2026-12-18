@@ -1,0 +1,1831 @@
+{
+  "objects": [
+    {
+      "name": "Radio",
+      "prompt": "¿Qué programa escuchabas?",
+      "image": "objects/00.jpg"
+    },
+    {
+      "name": "Teléfono de disco",
+      "prompt": "¿A quién llamabas con frecuencia?",
+      "image": "objects/01.jpg"
+    },
+    {
+      "name": "Reloj de mesa",
+      "prompt": "¿Cómo organizabas tus horarios?",
+      "image": "objects/02.jpg"
+    },
+    {
+      "name": "Cámara de fotos",
+      "prompt": "¿Qué ocasión te gustaba fotografiar?",
+      "image": "objects/03.jpg"
+    },
+    {
+      "name": "Valija",
+      "prompt": "¿Recordás algún viaje especial?",
+      "image": "objects/04.jpg"
+    },
+    {
+      "name": "Máquina de coser",
+      "prompt": "¿Quién cosía en tu casa?",
+      "image": "objects/05.jpg"
+    },
+    {
+      "name": "Mate",
+      "prompt": "¿Con quién compartías el mate?",
+      "image": "objects/06.jpg"
+    },
+    {
+      "name": "Pava",
+      "prompt": "¿Cómo preparaban el té o el mate?",
+      "image": "objects/07.jpg"
+    },
+    {
+      "name": "Plancha",
+      "prompt": "¿Cómo se cuidaba la ropa?",
+      "image": "objects/08.jpg"
+    },
+    {
+      "name": "Máquina de escribir",
+      "prompt": "¿Qué cartas o documentos se escribían?",
+      "image": "objects/09.jpg"
+    },
+    {
+      "name": "Tocadiscos",
+      "prompt": "¿Qué música escuchabas?",
+      "image": "objects/10.jpg"
+    },
+    {
+      "name": "Disco de vinilo",
+      "prompt": "¿Qué canción elegirías hoy?",
+      "image": "objects/11.jpg"
+    },
+    {
+      "name": "Bicicleta",
+      "prompt": "¿Adónde ibas en bicicleta?",
+      "image": "objects/12.jpg"
+    },
+    {
+      "name": "Farol",
+      "prompt": "¿Qué hacían cuando se cortaba la luz?",
+      "image": "objects/13.jpg"
+    },
+    {
+      "name": "Silla de madera",
+      "prompt": "¿En qué lugar te gustaba sentarte?",
+      "image": "objects/14.jpg"
+    },
+    {
+      "name": "Taza enlozada",
+      "prompt": "¿Qué bebida te trae recuerdos?",
+      "image": "objects/15.jpg"
+    },
+    {
+      "name": "Reloj de bolsillo",
+      "prompt": "¿Quién usaba un reloj así?",
+      "image": "objects/16.jpg"
+    },
+    {
+      "name": "Lapicera fuente",
+      "prompt": "¿Cómo aprendiste a escribir?",
+      "image": "objects/17.jpg"
+    },
+    {
+      "name": "Carta",
+      "prompt": "¿A quién le escribirías una carta?",
+      "image": "objects/18.jpg"
+    },
+    {
+      "name": "Álbum de fotos",
+      "prompt": "¿Qué foto te gustaría contar?",
+      "image": "objects/19.jpg"
+    },
+    {
+      "name": "Canasto",
+      "prompt": "¿Qué llevaban en el canasto?",
+      "image": "objects/20.jpg"
+    },
+    {
+      "name": "Llave antigua",
+      "prompt": "¿Qué puertas recordás?",
+      "image": "objects/21.jpg"
+    },
+    {
+      "name": "Armónica",
+      "prompt": "¿Qué melodía te gusta?",
+      "image": "objects/22.jpg"
+    },
+    {
+      "name": "Dominó",
+      "prompt": "¿Con quién jugabas?",
+      "image": "objects/23.jpg"
+    },
+    {
+      "name": "Abanico",
+      "prompt": "¿Cómo pasaban los días de calor?",
+      "image": "objects/24.jpg"
+    },
+    {
+      "name": "Florero",
+      "prompt": "¿Qué flores había en tu casa?",
+      "image": "objects/25.jpg"
+    },
+    {
+      "name": "Palo de amasar",
+      "prompt": "¿Qué receta preparaban?",
+      "image": "objects/26.jpg"
+    },
+    {
+      "name": "Espejo de mano",
+      "prompt": "¿Qué costumbres de arreglo personal recordás?",
+      "image": "objects/27.jpg"
+    },
+    {
+      "name": "Lana y agujas",
+      "prompt": "¿Qué prendas tejían?",
+      "image": "objects/28.jpg"
+    },
+    {
+      "name": "Acordeón",
+      "prompt": "¿En qué fiestas escuchabas música?",
+      "image": "objects/29.jpg"
+    }
+  ],
+  "language": [
+    {
+      "text": "Al mal tiempo…",
+      "options": [
+        "buena suerte",
+        "mucho ruido",
+        "buena cara"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "Más vale pájaro en mano…",
+      "options": [
+        "que cien volando",
+        "que una carta",
+        "que un reloj nuevo"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "A caballo regalado…",
+      "options": [
+        "se le da un sombrero",
+        "no se le miran los dientes",
+        "se lo deja dormir"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "El que madruga…",
+      "options": [
+        "Dios lo ayuda",
+        "pierde el camino",
+        "compra flores"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Camarón que se duerme…",
+      "options": [
+        "se esconde en el árbol",
+        "se queda cantando",
+        "se lo lleva la corriente"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "No por mucho madrugar…",
+      "options": [
+        "llueve más fuerte",
+        "se acaba el verano",
+        "amanece más temprano"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "En casa de herrero…",
+      "options": [
+        "mesa de vidrio",
+        "cuchillo de palo",
+        "ventana de papel"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "A palabras necias…",
+      "options": [
+        "manos abiertas",
+        "oídos sordos",
+        "ojos cerrados"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Ojos que no ven…",
+      "options": [
+        "manos que no escriben",
+        "corazón que no siente",
+        "pies que no caminan"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "Perro que ladra…",
+      "options": [
+        "no come",
+        "no muerde",
+        "no corre"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Más vale tarde…",
+      "options": [
+        "que nunca",
+        "que temprano",
+        "que ayer"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Dime con quién andas…",
+      "options": [
+        "y te diré la hora",
+        "y te diré quién eres",
+        "y te daré un libro"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "Agua que no has de beber…",
+      "options": [
+        "déjala correr",
+        "pintala de azul",
+        "guardala en un cajón"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "No hay mal…",
+      "options": [
+        "que por bien no venga",
+        "que llegue en tren",
+        "que tenga tres puertas"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "El hábito…",
+      "options": [
+        "pinta la pared",
+        "no hace al monje",
+        "arregla el reloj"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "A buen entendedor…",
+      "options": [
+        "pocas palabras bastan",
+        "dos tazas alcanzan",
+        "muchas llaves sobran"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "De tal palo…",
+      "options": [
+        "tal nube",
+        "tal astilla",
+        "tal zapato"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Barriga llena…",
+      "options": [
+        "corazón contento",
+        "puerta cerrada",
+        "reloj atrasado"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "La unión…",
+      "options": [
+        "rompe el papel",
+        "hace la fuerza",
+        "cambia el clima"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Quien mucho abarca…",
+      "options": [
+        "poco aprieta",
+        "nunca mira",
+        "siempre canta"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál es una fruta?",
+      "options": [
+        "Pera",
+        "Martillo",
+        "Silla"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál es una herramienta?",
+      "options": [
+        "Bufanda",
+        "Uva",
+        "Pinza"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál es un ave?",
+      "options": [
+        "Vaso",
+        "Tren",
+        "Gorrión"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál es una prenda?",
+      "options": [
+        "Árbol",
+        "Pava",
+        "Camisa"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál es un mueble?",
+      "options": [
+        "Lápiz",
+        "Mesa",
+        "Limón"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál es un transporte?",
+      "options": [
+        "Flor",
+        "Colectivo",
+        "Pan"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál es un instrumento musical?",
+      "options": [
+        "Zapato",
+        "Sartén",
+        "Guitarra"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál es una verdura?",
+      "options": [
+        "Almohada",
+        "Reloj",
+        "Zanahoria"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál es un útil escolar?",
+      "options": [
+        "Escoba",
+        "Cuaderno",
+        "Naranja"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál es una flor?",
+      "options": [
+        "Rosa",
+        "Mate",
+        "Tijera"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál es un animal doméstico?",
+      "options": [
+        "Gato",
+        "Nube",
+        "Plato"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál es una bebida?",
+      "options": [
+        "Llave",
+        "Sillón",
+        "Té"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál es un calzado?",
+      "options": [
+        "Rama",
+        "Botín",
+        "Tenedor"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál es un electrodoméstico?",
+      "options": [
+        "Heladera",
+        "Cereza",
+        "Pañuelo"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál es un parte del cuerpo?",
+      "options": [
+        "Mano",
+        "Vela",
+        "Banco"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «alegre»?",
+      "options": [
+        "triste",
+        "duro",
+        "contento"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «rápido»?",
+      "options": [
+        "veloz",
+        "oscuro",
+        "lento"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «enorme»?",
+      "options": [
+        "gigante",
+        "pequeño",
+        "fino"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «sereno»?",
+      "options": [
+        "ruidoso",
+        "amargo",
+        "tranquilo"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «hermoso»?",
+      "options": [
+        "bello",
+        "áspero",
+        "vacío"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «comenzar»?",
+      "options": [
+        "terminar",
+        "dormir",
+        "iniciar"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «observar»?",
+      "options": [
+        "barrer",
+        "mirar",
+        "correr"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «conversar»?",
+      "options": [
+        "pintar",
+        "cortar",
+        "charlar"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «valiente»?",
+      "options": [
+        "lejano",
+        "frío",
+        "corajudo"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «cercano»?",
+      "options": [
+        "pesado",
+        "próximo",
+        "distante"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «sencillo»?",
+      "options": [
+        "complicado",
+        "simple",
+        "salado"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «recordar»?",
+      "options": [
+        "cocinar",
+        "olvidar",
+        "rememorar"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «regalar»?",
+      "options": [
+        "esconder",
+        "obsequiar",
+        "romper"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «finalizar»?",
+      "options": [
+        "mezclar",
+        "terminar",
+        "empezar"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa algo parecido a «luminoso»?",
+      "options": [
+        "lento",
+        "oscuro",
+        "brillante"
+      ],
+      "answer": 2,
+      "level": 3
+    }
+  ],
+  "logic": [
+    {
+      "text": "¿Qué número sigue? 1, 3, 5, 7…",
+      "options": [
+        "11",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 1, 4, 7, 10…",
+      "options": [
+        "16",
+        "14",
+        "13"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 1, 5, 9, 13…",
+      "options": [
+        "17",
+        "18",
+        "21"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 1, 6, 11, 16…",
+      "options": [
+        "26",
+        "21",
+        "22"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 1, 7, 13, 19…",
+      "options": [
+        "31",
+        "25",
+        "26"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 2, 4, 6, 8…",
+      "options": [
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 2, 5, 8, 11…",
+      "options": [
+        "17",
+        "15",
+        "14"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 2, 6, 10, 14…",
+      "options": [
+        "22",
+        "18",
+        "19"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 2, 7, 12, 17…",
+      "options": [
+        "27",
+        "22",
+        "23"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 2, 8, 14, 20…",
+      "options": [
+        "32",
+        "27",
+        "26"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 3, 5, 7, 9…",
+      "options": [
+        "11",
+        "13",
+        "12"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 3, 6, 9, 12…",
+      "options": [
+        "16",
+        "18",
+        "15"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 3, 7, 11, 15…",
+      "options": [
+        "19",
+        "20",
+        "23"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 3, 8, 13, 18…",
+      "options": [
+        "24",
+        "23",
+        "28"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 3, 9, 15, 21…",
+      "options": [
+        "27",
+        "28",
+        "33"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 4, 6, 8, 10…",
+      "options": [
+        "13",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 4, 7, 10, 13…",
+      "options": [
+        "17",
+        "19",
+        "16"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 4, 8, 12, 16…",
+      "options": [
+        "24",
+        "20",
+        "21"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 4, 9, 14, 19…",
+      "options": [
+        "25",
+        "29",
+        "24"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 4, 10, 16, 22…",
+      "options": [
+        "28",
+        "34",
+        "29"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Hay 6 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "8",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Hay 7 naranjas. Se regalan 3. ¿Cuántas quedan?",
+      "options": [
+        "5",
+        "4",
+        "10"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Hay 8 naranjas. Se regalan 4. ¿Cuántas quedan?",
+      "options": [
+        "5",
+        "4",
+        "12"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "Hay 9 naranjas. Se regalan 5. ¿Cuántas quedan?",
+      "options": [
+        "5",
+        "4",
+        "14"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Hay 10 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "12",
+        "9",
+        "8"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Hay 11 naranjas. Se regalan 3. ¿Cuántas quedan?",
+      "options": [
+        "14",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "Hay 12 naranjas. Se regalan 4. ¿Cuántas quedan?",
+      "options": [
+        "9",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Hay 13 naranjas. Se regalan 5. ¿Cuántas quedan?",
+      "options": [
+        "18",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Hay 14 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "13",
+        "16",
+        "12"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Hay 15 naranjas. Se regalan 3. ¿Cuántas quedan?",
+      "options": [
+        "13",
+        "12",
+        "18"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Hay 16 naranjas. Se regalan 4. ¿Cuántas quedan?",
+      "options": [
+        "20",
+        "13",
+        "12"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Hay 17 naranjas. Se regalan 5. ¿Cuántas quedan?",
+      "options": [
+        "13",
+        "12",
+        "22"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "Hay 18 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "16",
+        "17",
+        "20"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Hay 19 naranjas. Se regalan 3. ¿Cuántas quedan?",
+      "options": [
+        "17",
+        "22",
+        "16"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Hay 20 naranjas. Se regalan 4. ¿Cuántas quedan?",
+      "options": [
+        "24",
+        "16",
+        "17"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué sigue? ○ △ ○ △ ○ …",
+      "options": [
+        "○",
+        "△",
+        "Fin"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué sigue? □ ○ □ ○ □ …",
+      "options": [
+        "○",
+        "□",
+        "Fin"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué sigue? ★ ◇ ★ ◇ ★ …",
+      "options": [
+        "Fin",
+        "★",
+        "◇"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Qué sigue? A B A B A …",
+      "options": [
+        "Fin",
+        "A",
+        "B"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué sigue? Sol Luna Sol Luna Sol …",
+      "options": [
+        "Luna",
+        "Sol",
+        "Fin"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué sigue? 1 3 1 3 1 …",
+      "options": [
+        "3",
+        "1",
+        "Fin"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué sigue? ● □ ● □ ● …",
+      "options": [
+        "□",
+        "Fin",
+        "●"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Qué sigue? ▲ ○ ▲ ○ ▲ …",
+      "options": [
+        "▲",
+        "○",
+        "Fin"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué sigue? Flor Hoja Flor Hoja Flor …",
+      "options": [
+        "Flor",
+        "Hoja",
+        "Fin"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué sigue? M N M N M …",
+      "options": [
+        "Fin",
+        "N",
+        "M"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué sigue? 2 5 2 5 2 …",
+      "options": [
+        "Fin",
+        "2",
+        "5"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Qué sigue? ☀ ☁ ☀ ☁ ☀ …",
+      "options": [
+        "☁",
+        "☀",
+        "Fin"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué sigue? ◇ △ ◇ △ ◇ …",
+      "options": [
+        "Fin",
+        "△",
+        "◇"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué sigue? X O X O X …",
+      "options": [
+        "O",
+        "X",
+        "Fin"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué sigue? ■ ★ ■ ★ ■ …",
+      "options": [
+        "★",
+        "■",
+        "Fin"
+      ],
+      "answer": 0,
+      "level": 3
+    }
+  ],
+  "crafts": [
+    {
+      "title": "Collage de alegrías",
+      "materials": "Revistas, cartulina, pegamento",
+      "steps": [
+        "Elegí imágenes que te gusten",
+        "Ordenalas sin pegar",
+        "Pegalas y agregá un título"
+      ]
+    },
+    {
+      "title": "Señalador floral",
+      "materials": "Cartulina, lápices, cinta",
+      "steps": [
+        "Recortá una tira",
+        "Dibujá flores",
+        "Decorá un extremo con cinta"
+      ]
+    },
+    {
+      "title": "Tarjeta de agradecimiento",
+      "materials": "Papel, colores",
+      "steps": [
+        "Doblá el papel",
+        "Dibujá una figura",
+        "Escribí o dictá un mensaje"
+      ]
+    },
+    {
+      "title": "Árbol de recuerdos",
+      "materials": "Cartulina, hojas de papel",
+      "steps": [
+        "Dibujá un tronco",
+        "Escribí recuerdos en hojas",
+        "Pegá las hojas al árbol"
+      ]
+    },
+    {
+      "title": "Mosaico de papel",
+      "materials": "Papeles de colores, pegamento",
+      "steps": [
+        "Cortá trozos grandes",
+        "Formá un dibujo",
+        "Pegá los trozos"
+      ]
+    },
+    {
+      "title": "Marco de fotografía",
+      "materials": "Cartón, papel, foto",
+      "steps": [
+        "Prepará un marco con ayuda",
+        "Decorá los bordes",
+        "Colocá una copia de la foto"
+      ]
+    },
+    {
+      "title": "Flores de papel",
+      "materials": "Papel, cinta",
+      "steps": [
+        "Doblá el papel en acordeón",
+        "Uní el centro con cinta",
+        "Abrí los pliegues"
+      ]
+    },
+    {
+      "title": "Banderines",
+      "materials": "Papel, hilo, cinta",
+      "steps": [
+        "Dibujá triángulos",
+        "Decorá cada uno",
+        "Unilos con cinta al hilo"
+      ]
+    },
+    {
+      "title": "Portavasos de cartón",
+      "materials": "Cartón, papel, pegamento",
+      "steps": [
+        "Prepará círculos",
+        "Decorá con formas",
+        "Dejá secar"
+      ]
+    },
+    {
+      "title": "Paisaje con esponja",
+      "materials": "Esponja, témpera lavable, papel",
+      "steps": [
+        "Elegí colores",
+        "Estampá cielo y suelo",
+        "Agregá detalles"
+      ]
+    },
+    {
+      "title": "Postal del barrio",
+      "materials": "Cartulina, lápices",
+      "steps": [
+        "Dibujá un lugar conocido",
+        "Agregá un recuerdo",
+        "Escribí un saludo"
+      ]
+    },
+    {
+      "title": "Guirnalda de palabras",
+      "materials": "Papel, cinta",
+      "steps": [
+        "Elegí palabras positivas",
+        "Escribilas en tarjetas",
+        "Unilas con cinta"
+      ]
+    },
+    {
+      "title": "Animales de papel",
+      "materials": "Cartulina, lápices",
+      "steps": [
+        "Elegí un animal",
+        "Armá la silueta",
+        "Dibujá sus detalles"
+      ]
+    },
+    {
+      "title": "Cuaderno decorado",
+      "materials": "Cuaderno, papeles, pegamento",
+      "steps": [
+        "Elegí un diseño",
+        "Forrá la tapa",
+        "Agregá una etiqueta"
+      ]
+    },
+    {
+      "title": "Estampa de hojas",
+      "materials": "Hojas caídas, lápices, papel",
+      "steps": [
+        "Colocá una hoja bajo el papel",
+        "Frotá suavemente con lápiz",
+        "Compará las formas"
+      ]
+    },
+    {
+      "title": "Imán de recuerdos",
+      "materials": "Cartón, papel, cinta magnética",
+      "steps": [
+        "Dibujá una figura",
+        "Pegala al cartón",
+        "Colocá cinta magnética con ayuda"
+      ]
+    },
+    {
+      "title": "Sobre artesanal",
+      "materials": "Papel, cinta",
+      "steps": [
+        "Doblá los laterales",
+        "Fijá con cinta",
+        "Guardá un mensaje"
+      ]
+    },
+    {
+      "title": "Rueda de colores",
+      "materials": "Papel, lápices",
+      "steps": [
+        "Dibujá un círculo dividido",
+        "Elegí colores",
+        "Buscá combinaciones"
+      ]
+    },
+    {
+      "title": "Recetario ilustrado",
+      "materials": "Hojas, lápices, carpeta",
+      "steps": [
+        "Elegí una receta",
+        "Anotá los pasos",
+        "Ilustrá un ingrediente"
+      ]
+    },
+    {
+      "title": "Caja de buenos deseos",
+      "materials": "Caja pequeña, papel, lápices",
+      "steps": [
+        "Decorá la caja",
+        "Escribí deseos en tarjetas",
+        "Guardalos dentro"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "La semilla de Elena",
+      "body": "Elena encontró una semilla en su jardín. La plantó y la regó cada mañana. Cuando apareció una flor, se la regaló a su vecina.",
+      "questions": [
+        {
+          "text": "¿Qué encontró Elena?",
+          "options": [
+            "Una carta",
+            "Una semilla",
+            "Una llave"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿A quién regaló la flor?",
+          "options": [
+            "A su primo",
+            "A su vecina",
+            "A su maestro"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "El tren de las cinco",
+      "body": "Julián esperó el tren con una bolsa de mandarinas. Al subir, compartió una con una viajera. Conversaron hasta llegar al pueblo.",
+      "questions": [
+        {
+          "text": "¿Qué llevaba Julián?",
+          "options": [
+            "Pan",
+            "Mandarinas",
+            "Libros"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Con quién conversó?",
+          "options": [
+            "Su médico",
+            "El panadero",
+            "Una viajera"
+          ],
+          "answer": 2,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La radio del patio",
+      "body": "Susana encendió la radio mientras barría el patio. Escuchó un tango y llamó a su hermana para bailar juntas.",
+      "questions": [
+        {
+          "text": "¿Qué música escuchó?",
+          "options": [
+            "Un tango",
+            "Un vals",
+            "Una zamba"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿A quién llamó?",
+          "options": [
+            "A su nieto",
+            "A su hermana",
+            "A su vecino"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "El mantel azul",
+      "body": "Alicia encontró un mantel azul en un cajón. Lo lavó y lo puso en la mesa para recibir a sus amigas. Compartieron torta y conversación.",
+      "questions": [
+        {
+          "text": "¿De qué color era el mantel?",
+          "options": [
+            "Azul",
+            "Verde",
+            "Rojo"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Qué compartieron?",
+          "options": [
+            "Ensalada",
+            "Torta",
+            "Sopa"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La biblioteca de barrio",
+      "body": "Ramón llevó tres libros a la biblioteca. La bibliotecaria le recomendó una novela sobre el río. Se sentó junto a la ventana para leer.",
+      "questions": [
+        {
+          "text": "¿Cuántos libros llevó?",
+          "options": [
+            "Dos",
+            "Tres",
+            "Cinco"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Dónde se sentó?",
+          "options": [
+            "En el patio",
+            "Junto a la ventana",
+            "En la vereda"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "Una tarde de lluvia",
+      "body": "Marta miró la lluvia desde la ventana. Preparó mate y sacó un rompecabezas. Su hijo se sumó al juego después de merendar.",
+      "questions": [
+        {
+          "text": "¿Qué preparó Marta?",
+          "options": [
+            "Mate",
+            "Jugo",
+            "Café"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Qué juego eligió?",
+          "options": [
+            "Ajedrez",
+            "Rompecabezas",
+            "Dominó"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "El jardín compartido",
+      "body": "Hugo llevó una maceta a la plaza. Una vecina trajo tierra y otra, semillas. Juntos armaron un pequeño jardín para el barrio.",
+      "questions": [
+        {
+          "text": "¿Qué llevó Hugo?",
+          "options": [
+            "Una bolsa de pan",
+            "Una silla",
+            "Una maceta"
+          ],
+          "answer": 2,
+          "level": 1
+        },
+        {
+          "text": "¿Dónde armaron el jardín?",
+          "options": [
+            "En la plaza",
+            "En la estación",
+            "En la escuela"
+          ],
+          "answer": 0,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "El cumpleaños sorpresa",
+      "body": "Rosa creyó que pasaría una tarde tranquila. Cuando abrió la puerta, sus amistades llegaron con una torta de limón y una canción.",
+      "questions": [
+        {
+          "text": "¿Qué sabor tenía la torta?",
+          "options": [
+            "Vainilla",
+            "Limón",
+            "Chocolate"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Quiénes llegaron?",
+          "options": [
+            "Los músicos de la radio",
+            "Sus amistades",
+            "Los carteros"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La bufanda",
+      "body": "Esteban tejió una bufanda gris para su nieta. Cada tarde avanzó un poco. Cuando llegó el frío, se la entregó envuelta en papel.",
+      "questions": [
+        {
+          "text": "¿Qué tejió Esteban?",
+          "options": [
+            "Bufanda",
+            "Gorro",
+            "Guantes"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Para quién era?",
+          "options": [
+            "Su vecino",
+            "Su hermano",
+            "Su nieta"
+          ],
+          "answer": 2,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La receta de Clara",
+      "body": "Clara anotó la receta de sus empanadas en un cuaderno. Su amiga agregó un consejo para el relleno. Decidieron cocinar juntas el domingo.",
+      "questions": [
+        {
+          "text": "¿Qué anotó Clara?",
+          "options": [
+            "Receta de empanadas",
+            "Una poesía",
+            "Lista de compras"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Qué día cocinarían?",
+          "options": [
+            "Lunes",
+            "Martes",
+            "Domingo"
+          ],
+          "answer": 2,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La caminata",
+      "body": "Nora salió a caminar por el parque. Vio un hornero y se detuvo a observarlo. Al volver, dibujó el nido en su cuaderno.",
+      "questions": [
+        {
+          "text": "¿Qué ave vio?",
+          "options": [
+            "Paloma",
+            "Hornero",
+            "Canario"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Qué dibujó?",
+          "options": [
+            "El nido",
+            "Un árbol",
+            "Un banco"
+          ],
+          "answer": 0,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La carta de lejos",
+      "body": "Pedro recibió una carta de su prima. Ella contaba que había aprendido a tocar la guitarra. Pedro le respondió con una foto de su patio.",
+      "questions": [
+        {
+          "text": "¿De quién era la carta?",
+          "options": [
+            "Su maestra",
+            "Su prima",
+            "Su madre"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Qué instrumento aprendió?",
+          "options": [
+            "Guitarra",
+            "Piano",
+            "Flauta"
+          ],
+          "answer": 0,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "El banco de la plaza",
+      "body": "Inés se sentó en un banco a escuchar a los chicos jugar. Una amiga llegó con dos manzanas. Compartieron la fruta y hablaron del verano.",
+      "questions": [
+        {
+          "text": "¿Qué llevó la amiga?",
+          "options": [
+            "Peras",
+            "Manzanas",
+            "Bananas"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿De qué estación hablaron?",
+          "options": [
+            "Otoño",
+            "Verano",
+            "Invierno"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "El cuaderno verde",
+      "body": "Oscar compró un cuaderno verde en la feria. Cada noche anotó algo bueno del día. Al final de la semana leyó sus notas con alegría.",
+      "questions": [
+        {
+          "text": "¿De qué color era el cuaderno?",
+          "options": [
+            "Verde",
+            "Azul",
+            "Rojo"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Cuándo escribía?",
+          "options": [
+            "Cada mañana",
+            "Cada noche",
+            "Al mediodía"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La feria de artesanos",
+      "body": "Beatriz eligió un pequeño florero en la feria. El artesano le contó cómo lo había hecho. En casa, puso tres margaritas dentro.",
+      "questions": [
+        {
+          "text": "¿Qué compró Beatriz?",
+          "options": [
+            "Canasto",
+            "Florero",
+            "Mate"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Qué flores puso?",
+          "options": [
+            "Rosas",
+            "Margaritas",
+            "Claveles"
+          ],
+          "answer": 1,
+          "level": 1
+        }
+      ]
+    }
+  ],
+  "bio": [
+    "Mi primer trabajo",
+    "Una comida de mi infancia",
+    "Un viaje inolvidable",
+    "Una canción especial",
+    "Un consejo que recibí",
+    "Una amistad importante",
+    "Mi barrio de antes",
+    "Una fiesta que disfruté",
+    "Una tarea que aprendí",
+    "Un libro que recuerdo",
+    "Una persona que admiro",
+    "Un logro personal",
+    "Un juego de mi infancia",
+    "Una tradición familiar",
+    "Un lugar que me da calma",
+    "Un objeto que guardo",
+    "Lo que me gusta enseñar",
+    "Un día en el campo o la ciudad",
+    "Un deseo para el futuro",
+    "Una enseñanza que quiero compartir"
+  ],
+  "mandalas": [
+    {
+      "name": "Diseño 1: Flor",
+      "petals": 6,
+      "rings": 1
+    },
+    {
+      "name": "Diseño 2: Estrella",
+      "petals": 8,
+      "rings": 1
+    },
+    {
+      "name": "Diseño 3: Ronda",
+      "petals": 10,
+      "rings": 1
+    },
+    {
+      "name": "Diseño 4: Sol",
+      "petals": 12,
+      "rings": 1
+    },
+    {
+      "name": "Diseño 5: Jardín",
+      "petals": 14,
+      "rings": 1
+    },
+    {
+      "name": "Diseño 6: Flor",
+      "petals": 6,
+      "rings": 2
+    },
+    {
+      "name": "Diseño 7: Estrella",
+      "petals": 8,
+      "rings": 2
+    },
+    {
+      "name": "Diseño 8: Ronda",
+      "petals": 10,
+      "rings": 2
+    },
+    {
+      "name": "Diseño 9: Sol",
+      "petals": 12,
+      "rings": 2
+    },
+    {
+      "name": "Diseño 10: Jardín",
+      "petals": 14,
+      "rings": 2
+    },
+    {
+      "name": "Diseño 11: Flor",
+      "petals": 6,
+      "rings": 3
+    },
+    {
+      "name": "Diseño 12: Estrella",
+      "petals": 8,
+      "rings": 3
+    },
+    {
+      "name": "Diseño 13: Ronda",
+      "petals": 10,
+      "rings": 3
+    },
+    {
+      "name": "Diseño 14: Sol",
+      "petals": 12,
+      "rings": 3
+    },
+    {
+      "name": "Diseño 15: Jardín",
+      "petals": 14,
+      "rings": 3
+    }
+  ]
+}
