@@ -83,6 +83,8 @@ data class WordBoard(val size: Int, val letters: List<Char>, val targets: Map<St
 val PALABRAS = listOf(
     "MATE", "ROSA", "SOL", "LUNA", "PAN", "TREN", "CASA", "FLOR", "MAR", "TANGO",
     "RADIO", "PAVA", "GATO", "PERRO", "BARCO", "CAFE", "PLAZA", "CAMPO", "NIDO", "VALS",
+    "PATIO", "MESA", "LIBRO", "FOTO", "BARRIO", "TORTA", "HILO", "LANA", "SILLA", "VELA",
+    "PARRA", "HORNO", "PLATO", "TRIGO", "MIEL", "OLIVO", "CARTA", "NUBE", "PALOMA", "ABUELO",
 )
 
 fun wordBoard(level: Int, random: Random = Random): WordBoard {

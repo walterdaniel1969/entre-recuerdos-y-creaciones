@@ -493,7 +493,7 @@
       "level": 2
     },
     {
-      "text": "¿Cuál es un parte del cuerpo?",
+      "text": "¿Cuál es una parte del cuerpo?",
       "options": [
         "Mano",
         "Vela",
@@ -651,6 +651,536 @@
       ],
       "answer": 2,
       "level": 3
+    },
+    {
+      "text": "Cría cuervos…",
+      "options": [
+        "y cantarán de noche",
+        "y tendrás compañía",
+        "y te sacarán los ojos"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Del dicho al hecho…",
+      "options": [
+        "hay una sonrisa",
+        "hay mucho trecho",
+        "no hay nada"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Cuando el río suena…",
+      "options": [
+        "los peces cantan",
+        "es que llueve",
+        "agua trae"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "Al que no quiere caldo…",
+      "options": [
+        "taza y media",
+        "un plato de sopa",
+        "pan con manteca"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Zapatero…",
+      "options": [
+        "a tus zapatos",
+        "a tu taller",
+        "con cordones"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "El que avisa…",
+      "options": [
+        "llega temprano",
+        "habla mucho",
+        "no traiciona"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Mal de muchos…",
+      "options": [
+        "alegría de pocos",
+        "consuelo de tontos",
+        "remedio de todos"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "En boca cerrada…",
+      "options": [
+        "se guarda el pan",
+        "no hay palabras",
+        "no entran moscas"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "Lo que no mata…",
+      "options": [
+        "se olvida",
+        "entretiene",
+        "fortalece"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Donde manda capitán…",
+      "options": [
+        "hay buena pesca",
+        "navega el barco",
+        "no manda marinero"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "A falta de pan…",
+      "options": [
+        "buenas son tortas",
+        "buenas son galletas",
+        "se come fruta"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Quien siembra vientos…",
+      "options": [
+        "tiene buena cosecha",
+        "recoge flores",
+        "recoge tempestades"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Muerto el perro…",
+      "options": [
+        "se acabó la rabia",
+        "llegó la calma",
+        "se terminó el juego"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "Hecha la ley…",
+      "options": [
+        "hecha la trampa",
+        "todos contentos",
+        "llega el orden"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "Más sabe el diablo por viejo…",
+      "options": [
+        "que por sabio",
+        "que por diablo",
+        "que por mañero"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Cada loco…",
+      "options": [
+        "con su tema",
+        "con su sombrero",
+        "en su casa"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Tanto va el cántaro a la fuente…",
+      "options": [
+        "que aprende a nadar",
+        "que se llena de flores",
+        "que al final se rompe"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Ver para…",
+      "options": [
+        "creer",
+        "saber",
+        "comer"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Lo que es del César…",
+      "options": [
+        "vuelve al pueblo",
+        "se guarda en el cajón",
+        "se le da al César"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Quien ríe último…",
+      "options": [
+        "se cansa antes",
+        "ríe solo",
+        "ríe mejor"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «frío»?",
+      "options": [
+        "caliente",
+        "fresco",
+        "helado"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «alto»?",
+      "options": [
+        "largo",
+        "bajo",
+        "grande"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «día»?",
+      "options": [
+        "noche",
+        "sol",
+        "mañana"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «lleno»?",
+      "options": [
+        "pesado",
+        "completo",
+        "vacío"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «rápido»?",
+      "options": [
+        "lento",
+        "veloz",
+        "ágil"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «abrir»?",
+      "options": [
+        "cerrar",
+        "mirar",
+        "empujar"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «antiguo»?",
+      "options": [
+        "moderno",
+        "usado",
+        "viejo"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «generoso»?",
+      "options": [
+        "amable",
+        "egoísta",
+        "tímido"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «ruidoso»?",
+      "options": [
+        "alegre",
+        "silencioso",
+        "cantor"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «subir»?",
+      "options": [
+        "trepar",
+        "saltar",
+        "bajar"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «valiente»?",
+      "options": [
+        "fuerte",
+        "miedoso",
+        "audaz"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «ancho»?",
+      "options": [
+        "angosto",
+        "amplio",
+        "largo"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «ausente»?",
+      "options": [
+        "callado",
+        "presente",
+        "lejano"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «escaso»?",
+      "options": [
+        "raro",
+        "abundante",
+        "poco"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué palabra significa lo contrario de «aceptar»?",
+      "options": [
+        "admitir",
+        "recibir",
+        "rechazar"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Adivinanza: Blanca por dentro, verde por fuera; si no lo adivinás, esperá. ¿Qué es?",
+      "options": [
+        "La pera",
+        "La manzana",
+        "El limón"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Adivinanza: Tiene agujas y no cose, anda sin pies y nunca se va. ¿Qué es?",
+      "options": [
+        "El reloj",
+        "El cactus",
+        "La brújula"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Adivinanza: Oro parece, plata no es. ¿Qué es?",
+      "options": [
+        "El plátano",
+        "El sol",
+        "El anillo"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Adivinanza: Tiene dientes y no come, tiene cabeza y no es hombre. ¿Qué es?",
+      "options": [
+        "El ajo",
+        "El peine",
+        "El serrucho"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Adivinanza: Cuanto más lo mojás, más se seca. ¿Qué es?",
+      "options": [
+        "La toalla",
+        "La esponja",
+        "El paraguas"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Adivinanza: Vuela sin alas, silba sin boca. ¿Qué es?",
+      "options": [
+        "El viento",
+        "La pava",
+        "El pájaro"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Adivinanza: Tengo hojas y no soy árbol, tengo lomo y no soy caballo. ¿Qué es?",
+      "options": [
+        "El cuaderno de dibujo",
+        "La lechuga",
+        "El libro"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Adivinanza: Sube llena y baja vacía; si no se apura, la sopa se enfría. ¿Qué es?",
+      "options": [
+        "El ascensor",
+        "La cuchara",
+        "La olla"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "Adivinanza: Muchas damas en un castillo, todas visten de amarillo. ¿Qué es?",
+      "options": [
+        "La colmena",
+        "El girasol",
+        "La naranja"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Adivinanza: Te la digo y no la entendés, te la repito y no la sabés. ¿Qué es?",
+      "options": [
+        "La tela",
+        "La adivinanza",
+        "La palabra"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál NO es una fruta?",
+      "options": [
+        "Zapallo",
+        "Durazno",
+        "Ciruela"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál NO es un color?",
+      "options": [
+        "Bordó",
+        "Martes",
+        "Celeste"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál NO es un mes?",
+      "options": [
+        "Sábado",
+        "Octubre",
+        "Abril"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál NO es un ave?",
+      "options": [
+        "Mariposa",
+        "Benteveo",
+        "Hornero"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál NO es un baile?",
+      "options": [
+        "Chacarera",
+        "Truco",
+        "Tango"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál NO es una comida típica?",
+      "options": [
+        "Sombrero",
+        "Locro",
+        "Empanada"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál NO es un río argentino?",
+      "options": [
+        "Uruguay",
+        "Amazonas",
+        "Paraná"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál NO es un juego de cartas?",
+      "options": [
+        "Rayuela",
+        "Chinchón",
+        "Truco"
+      ],
+      "answer": 0,
+      "level": 2
     }
   ],
   "logic": [
@@ -682,7 +1212,7 @@
         "21"
       ],
       "answer": 0,
-      "level": 3
+      "level": 2
     },
     {
       "text": "¿Qué número sigue? 1, 6, 11, 16…",
@@ -692,7 +1222,7 @@
         "22"
       ],
       "answer": 1,
-      "level": 1
+      "level": 3
     },
     {
       "text": "¿Qué número sigue? 1, 7, 13, 19…",
@@ -702,7 +1232,7 @@
         "26"
       ],
       "answer": 1,
-      "level": 2
+      "level": 3
     },
     {
       "text": "¿Qué número sigue? 2, 4, 6, 8…",
@@ -712,7 +1242,7 @@
         "12"
       ],
       "answer": 0,
-      "level": 3
+      "level": 1
     },
     {
       "text": "¿Qué número sigue? 2, 5, 8, 11…",
@@ -722,7 +1252,7 @@
         "14"
       ],
       "answer": 2,
-      "level": 1
+      "level": 2
     },
     {
       "text": "¿Qué número sigue? 2, 6, 10, 14…",
@@ -752,7 +1282,7 @@
         "26"
       ],
       "answer": 2,
-      "level": 1
+      "level": 3
     },
     {
       "text": "¿Qué número sigue? 3, 5, 7, 9…",
@@ -762,7 +1292,7 @@
         "12"
       ],
       "answer": 0,
-      "level": 2
+      "level": 1
     },
     {
       "text": "¿Qué número sigue? 3, 6, 9, 12…",
@@ -772,7 +1302,7 @@
         "15"
       ],
       "answer": 2,
-      "level": 3
+      "level": 2
     },
     {
       "text": "¿Qué número sigue? 3, 7, 11, 15…",
@@ -782,7 +1312,7 @@
         "23"
       ],
       "answer": 0,
-      "level": 1
+      "level": 2
     },
     {
       "text": "¿Qué número sigue? 3, 8, 13, 18…",
@@ -792,7 +1322,7 @@
         "28"
       ],
       "answer": 1,
-      "level": 2
+      "level": 3
     },
     {
       "text": "¿Qué número sigue? 3, 9, 15, 21…",
@@ -832,7 +1362,7 @@
         "21"
       ],
       "answer": 1,
-      "level": 3
+      "level": 2
     },
     {
       "text": "¿Qué número sigue? 4, 9, 14, 19…",
@@ -842,7 +1372,7 @@
         "24"
       ],
       "answer": 2,
-      "level": 1
+      "level": 3
     },
     {
       "text": "¿Qué número sigue? 4, 10, 16, 22…",
@@ -852,156 +1382,6 @@
         "29"
       ],
       "answer": 0,
-      "level": 2
-    },
-    {
-      "text": "Hay 6 naranjas. Se regalan 2. ¿Cuántas quedan?",
-      "options": [
-        "8",
-        "4",
-        "5"
-      ],
-      "answer": 1,
-      "level": 1
-    },
-    {
-      "text": "Hay 7 naranjas. Se regalan 3. ¿Cuántas quedan?",
-      "options": [
-        "5",
-        "4",
-        "10"
-      ],
-      "answer": 1,
-      "level": 2
-    },
-    {
-      "text": "Hay 8 naranjas. Se regalan 4. ¿Cuántas quedan?",
-      "options": [
-        "5",
-        "4",
-        "12"
-      ],
-      "answer": 1,
-      "level": 3
-    },
-    {
-      "text": "Hay 9 naranjas. Se regalan 5. ¿Cuántas quedan?",
-      "options": [
-        "5",
-        "4",
-        "14"
-      ],
-      "answer": 1,
-      "level": 1
-    },
-    {
-      "text": "Hay 10 naranjas. Se regalan 2. ¿Cuántas quedan?",
-      "options": [
-        "12",
-        "9",
-        "8"
-      ],
-      "answer": 2,
-      "level": 2
-    },
-    {
-      "text": "Hay 11 naranjas. Se regalan 3. ¿Cuántas quedan?",
-      "options": [
-        "14",
-        "8",
-        "9"
-      ],
-      "answer": 1,
-      "level": 3
-    },
-    {
-      "text": "Hay 12 naranjas. Se regalan 4. ¿Cuántas quedan?",
-      "options": [
-        "9",
-        "8",
-        "16"
-      ],
-      "answer": 1,
-      "level": 1
-    },
-    {
-      "text": "Hay 13 naranjas. Se regalan 5. ¿Cuántas quedan?",
-      "options": [
-        "18",
-        "8",
-        "9"
-      ],
-      "answer": 1,
-      "level": 2
-    },
-    {
-      "text": "Hay 14 naranjas. Se regalan 2. ¿Cuántas quedan?",
-      "options": [
-        "13",
-        "16",
-        "12"
-      ],
-      "answer": 2,
-      "level": 3
-    },
-    {
-      "text": "Hay 15 naranjas. Se regalan 3. ¿Cuántas quedan?",
-      "options": [
-        "13",
-        "12",
-        "18"
-      ],
-      "answer": 1,
-      "level": 1
-    },
-    {
-      "text": "Hay 16 naranjas. Se regalan 4. ¿Cuántas quedan?",
-      "options": [
-        "20",
-        "13",
-        "12"
-      ],
-      "answer": 2,
-      "level": 2
-    },
-    {
-      "text": "Hay 17 naranjas. Se regalan 5. ¿Cuántas quedan?",
-      "options": [
-        "13",
-        "12",
-        "22"
-      ],
-      "answer": 1,
-      "level": 3
-    },
-    {
-      "text": "Hay 18 naranjas. Se regalan 2. ¿Cuántas quedan?",
-      "options": [
-        "16",
-        "17",
-        "20"
-      ],
-      "answer": 0,
-      "level": 1
-    },
-    {
-      "text": "Hay 19 naranjas. Se regalan 3. ¿Cuántas quedan?",
-      "options": [
-        "17",
-        "22",
-        "16"
-      ],
-      "answer": 2,
-      "level": 2
-    },
-    {
-      "text": "Hay 20 naranjas. Se regalan 4. ¿Cuántas quedan?",
-      "options": [
-        "24",
-        "16",
-        "17"
-      ],
-      "answer": 1,
       "level": 3
     },
     {
@@ -1022,7 +1402,7 @@
         "Fin"
       ],
       "answer": 0,
-      "level": 2
+      "level": 1
     },
     {
       "text": "¿Qué sigue? ★ ◇ ★ ◇ ★ …",
@@ -1032,7 +1412,7 @@
         "◇"
       ],
       "answer": 2,
-      "level": 3
+      "level": 1
     },
     {
       "text": "¿Qué sigue? A B A B A …",
@@ -1052,7 +1432,7 @@
         "Fin"
       ],
       "answer": 0,
-      "level": 2
+      "level": 1
     },
     {
       "text": "¿Qué sigue? 1 3 1 3 1 …",
@@ -1062,7 +1442,7 @@
         "Fin"
       ],
       "answer": 0,
-      "level": 3
+      "level": 1
     },
     {
       "text": "¿Qué sigue? ● □ ● □ ● …",
@@ -1082,7 +1462,7 @@
         "Fin"
       ],
       "answer": 1,
-      "level": 2
+      "level": 1
     },
     {
       "text": "¿Qué sigue? Flor Hoja Flor Hoja Flor …",
@@ -1092,7 +1472,7 @@
         "Fin"
       ],
       "answer": 1,
-      "level": 3
+      "level": 1
     },
     {
       "text": "¿Qué sigue? M N M N M …",
@@ -1112,7 +1492,7 @@
         "5"
       ],
       "answer": 2,
-      "level": 2
+      "level": 1
     },
     {
       "text": "¿Qué sigue? ☀ ☁ ☀ ☁ ☀ …",
@@ -1122,7 +1502,7 @@
         "Fin"
       ],
       "answer": 0,
-      "level": 3
+      "level": 1
     },
     {
       "text": "¿Qué sigue? ◇ △ ◇ △ ◇ …",
@@ -1142,7 +1522,7 @@
         "Fin"
       ],
       "answer": 0,
-      "level": 2
+      "level": 1
     },
     {
       "text": "¿Qué sigue? ■ ★ ■ ★ ■ …",
@@ -1152,7 +1532,407 @@
         "Fin"
       ],
       "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Hay 6 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "8",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Hay 10 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "12",
+        "9",
+        "8"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "Hay 14 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "13",
+        "16",
+        "12"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "Hay 18 naranjas. Se regalan 2. ¿Cuántas quedan?",
+      "options": [
+        "16",
+        "17",
+        "20"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Si hoy es lunes, ¿qué día es mañana?",
+      "options": [
+        "Miércoles",
+        "Martes",
+        "Domingo"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Si hoy es viernes, ¿qué día fue ayer?",
+      "options": [
+        "Jueves",
+        "Miércoles",
+        "Sábado"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Si hoy es miércoles, ¿qué día será pasado mañana?",
+      "options": [
+        "Sábado",
+        "Jueves",
+        "Viernes"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Si hoy es domingo, ¿qué día fue anteayer?",
+      "options": [
+        "Viernes",
+        "Jueves",
+        "Sábado"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué mes viene después de junio?",
+      "options": [
+        "Mayo",
+        "Agosto",
+        "Julio"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué mes viene antes de marzo?",
+      "options": [
+        "Febrero",
+        "Abril",
+        "Enero"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Si estamos en noviembre, ¿qué mes será dentro de tres meses?",
+      "options": [
+        "Marzo",
+        "Enero",
+        "Febrero"
+      ],
+      "answer": 2,
       "level": 3
+    },
+    {
+      "text": "¿Cuántos días tiene una semana?",
+      "options": [
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿En qué estación del año es Navidad en Argentina?",
+      "options": [
+        "Otoño",
+        "Invierno",
+        "Verano"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "Son las 3 de la tarde. ¿Qué hora será en 2 horas?",
+      "options": [
+        "Las 4",
+        "Las 5",
+        "Las 6"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "El colectivo pasa cada 15 minutos. Pasó a las 10. ¿Cuándo pasa el próximo?",
+      "options": [
+        "10:30",
+        "10:15",
+        "10:05"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Una película empieza a las 8 y dura una hora y media. ¿A qué hora termina?",
+      "options": [
+        "9:00",
+        "10:00",
+        "9:30"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "Compro pan por $300 y pago con $500. ¿Cuánto vuelto recibo?",
+      "options": [
+        "$300",
+        "$200",
+        "$100"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "Tres alfajores a $250 cada uno. ¿Cuánto pago en total?",
+      "options": [
+        "$750",
+        "$500",
+        "$1000"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "Pago con $1000 una compra de $650. ¿Cuánto me dan de vuelto?",
+      "options": [
+        "$350",
+        "$450",
+        "$250"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "En la mesa hay 4 platos y llegan 2 invitados más. ¿Cuántos platos hacen falta en total?",
+      "options": [
+        "5",
+        "8",
+        "6"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "Una docena de facturas son 12. ¿Cuántas son media docena?",
+      "options": [
+        "6",
+        "8",
+        "4"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "Tengo 2 docenas de huevos. ¿Cuántos huevos son?",
+      "options": [
+        "20",
+        "24",
+        "12"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Repartimos 12 caramelos entre 4 nietos. ¿Cuántos recibe cada uno?",
+      "options": [
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "Un frasco tiene 20 galletitas. Comemos 5 por día. ¿Para cuántos días alcanza?",
+      "options": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Cuál no pertenece al grupo? Perro, gato, mesa, caballo",
+      "options": [
+        "Mesa",
+        "Gato",
+        "Caballo"
+      ],
+      "answer": 0,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál no pertenece al grupo? Rojo, verde, azul, silla",
+      "options": [
+        "Azul",
+        "Verde",
+        "Silla"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál no pertenece al grupo? Guitarra, piano, violín, tenedor",
+      "options": [
+        "Piano",
+        "Tenedor",
+        "Violín"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Cuál no pertenece al grupo? Lunes, enero, jueves, sábado",
+      "options": [
+        "Sábado",
+        "Jueves",
+        "Enero"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál no pertenece al grupo? 2, 4, 7, 8",
+      "options": [
+        "7",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Cuál no pertenece al grupo? Rosa, clavel, roble, margarita",
+      "options": [
+        "Margarita",
+        "Roble",
+        "Clavel"
+      ],
+      "answer": 1,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 10, 20, 30, 40…",
+      "options": [
+        "45",
+        "50",
+        "60"
+      ],
+      "answer": 1,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 20, 18, 16, 14…",
+      "options": [
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": 1,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 1, 2, 4, 8…",
+      "options": [
+        "10",
+        "12",
+        "16"
+      ],
+      "answer": 2,
+      "level": 3
+    },
+    {
+      "text": "¿Qué número sigue? 5, 10, 15, 20…",
+      "options": [
+        "30",
+        "22",
+        "25"
+      ],
+      "answer": 2,
+      "level": 1
+    },
+    {
+      "text": "¿Qué número sigue? 100, 90, 80, 70…",
+      "options": [
+        "60",
+        "50",
+        "65"
+      ],
+      "answer": 0,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 1, 1, 2, 2, 3, 3…",
+      "options": [
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "level": 2
+    },
+    {
+      "text": "¿Qué número sigue? 3, 6, 12, 24…",
+      "options": [
+        "48",
+        "30",
+        "36"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "¿Qué letra sigue? A, C, E, G…",
+      "options": [
+        "I",
+        "J",
+        "H"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "Ana es mayor que Luis. Luis es mayor que Pedro. ¿Quién es el menor?",
+      "options": [
+        "Pedro",
+        "Ana",
+        "Luis"
+      ],
+      "answer": 0,
+      "level": 3
+    },
+    {
+      "text": "Si todas las rosas son flores, y esto es una rosa, entonces es…",
+      "options": [
+        "Una fruta",
+        "Un árbol",
+        "Una flor"
+      ],
+      "answer": 2,
+      "level": 2
     }
   ],
   "crafts": [
@@ -1334,6 +2114,96 @@
         "Decorá la caja",
         "Escribí deseos en tarjetas",
         "Guardalos dentro"
+      ]
+    },
+    {
+      "title": "Molinete de papel",
+      "materials": "Papel de color, palito, chinche",
+      "steps": [
+        "Recortá un cuadrado",
+        "Cortá las diagonales sin llegar al centro",
+        "Doblá las puntas al centro y fijalas al palito"
+      ]
+    },
+    {
+      "title": "Maceta decorada",
+      "materials": "Lata limpia, pintura, tierra, plantín",
+      "steps": [
+        "Pintá la lata con tus colores",
+        "Agregá dibujos o lunares",
+        "Llenala con tierra y plantá"
+      ]
+    },
+    {
+      "title": "Cadena de la amistad",
+      "materials": "Tiras de papel, pegamento, fibras",
+      "steps": [
+        "Escribí un nombre o un deseo en cada tira",
+        "Formá un aro con la primera",
+        "Enlazá las demás formando una cadena"
+      ]
+    },
+    {
+      "title": "Llavero de fieltro",
+      "materials": "Fieltro, aguja de punta roma, argolla",
+      "steps": [
+        "Dibujá una forma simple",
+        "Recortá dos piezas iguales",
+        "Cosé el borde y agregá la argolla"
+      ]
+    },
+    {
+      "title": "Retrato con botones",
+      "materials": "Cartulina, botones, pegamento",
+      "steps": [
+        "Dibujá la silueta de una cara",
+        "Elegí botones para ojos, boca y pelo",
+        "Pegalos y poné un título"
+      ]
+    },
+    {
+      "title": "Calendario del mes",
+      "materials": "Cartulina, regla, fibras, recortes",
+      "steps": [
+        "Dibujá una grilla de siete columnas",
+        "Escribí los días y las fechas importantes",
+        "Decoralo con recortes"
+      ]
+    },
+    {
+      "title": "Frasco de los recuerdos",
+      "materials": "Frasco, papelitos, cinta",
+      "steps": [
+        "Escribí recuerdos lindos en papelitos",
+        "Doblalos y ponelos en el frasco",
+        "Decorá la tapa con una cinta"
+      ]
+    },
+    {
+      "title": "Mariposas de papel plegado",
+      "materials": "Papel de color, limpiapipas o hilo",
+      "steps": [
+        "Plegá el papel en acordeón",
+        "Atá el centro",
+        "Abrí las alas y dales forma"
+      ]
+    },
+    {
+      "title": "Cuadro de semillas",
+      "materials": "Cartón, semillas, legumbres, pegamento",
+      "steps": [
+        "Dibujá un dibujo simple",
+        "Pegá semillas por zonas",
+        "Dejá secar y colgalo"
+      ]
+    },
+    {
+      "title": "Tarjeta para un ser querido",
+      "materials": "Cartulina, fotos o recortes, colores",
+      "steps": [
+        "Pensá a quién se la querés dar",
+        "Decorá el frente con dibujos o recortes",
+        "Escribí o dictá un mensaje"
       ]
     }
   ],
@@ -1727,6 +2597,266 @@
           "level": 1
         }
       ]
+    },
+    {
+      "title": "El baile del club",
+      "body": "Los sábados, Marta y Osvaldo iban al club del barrio. Cuando sonaba un tango, eran los primeros en salir a la pista. Una noche, la orquesta tocó su canción preferida y todos aplaudieron al verlos bailar.",
+      "questions": [
+        {
+          "text": "¿Adónde iban los sábados?",
+          "options": [
+            "A la plaza",
+            "Al club del barrio",
+            "Al cine"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Qué música los hacía salir primero a la pista?",
+          "options": [
+            "Una cumbia",
+            "Un vals",
+            "Un tango"
+          ],
+          "answer": 2,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La higuera de la abuela",
+      "body": "En el fondo de la casa había una higuera enorme. Cada verano, la abuela Rosa juntaba los higos y preparaba dulce en una olla grande. Los nietos esperaban el primer frasco con pan casero.",
+      "questions": [
+        {
+          "text": "¿Qué árbol había en el fondo?",
+          "options": [
+            "Una higuera",
+            "Un ciruelo",
+            "Un limonero"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Con qué comían el dulce los nietos?",
+          "options": [
+            "Con galletitas",
+            "Con pan casero",
+            "Con queso"
+          ],
+          "answer": 1,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "title": "El almacén de Don Pepe",
+      "body": "Don Pepe atendía su almacén desde temprano. Anotaba en una libreta lo que los vecinos llevaban fiado y siempre regalaba un caramelo a los chicos. Todos lo conocían por su bigote y su risa fuerte.",
+      "questions": [
+        {
+          "text": "¿Dónde anotaba Don Pepe lo fiado?",
+          "options": [
+            "En la pared",
+            "En una libreta",
+            "En un diario"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Qué les regalaba a los chicos?",
+          "options": [
+            "Un caramelo",
+            "Una figurita",
+            "Una fruta"
+          ],
+          "answer": 0,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "title": "La primera bicicleta",
+      "body": "Para su cumpleaños número diez, Raúl recibió una bicicleta roja. Su papá lo sostenía del asiento mientras pedaleaba por la vereda. Un día lo soltó sin avisar, y Raúl siguió andando solo, feliz.",
+      "questions": [
+        {
+          "text": "¿De qué color era la bicicleta?",
+          "options": [
+            "Azul",
+            "Verde",
+            "Roja"
+          ],
+          "answer": 2,
+          "level": 1
+        },
+        {
+          "text": "¿Qué hizo el papá un día?",
+          "options": [
+            "Le compró un casco",
+            "Lo soltó sin avisar",
+            "Le sacó las rueditas"
+          ],
+          "answer": 1,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "title": "El picnic en el río",
+      "body": "Un domingo de calor, la familia fue al río con canastas, mate y una pelota. Los chicos se metieron al agua mientras los grandes armaban sándwiches de milanesa. Al atardecer, volvieron cansados y contentos.",
+      "questions": [
+        {
+          "text": "¿Qué llevaron al río?",
+          "options": [
+            "Una carpa y una radio",
+            "Cañas de pescar",
+            "Canastas, mate y una pelota"
+          ],
+          "answer": 2,
+          "level": 1
+        },
+        {
+          "text": "¿De qué eran los sándwiches?",
+          "options": [
+            "De salame",
+            "De milanesa",
+            "De jamón y queso"
+          ],
+          "answer": 1,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "title": "El vestido para la fiesta",
+      "body": "Isabel quería un vestido nuevo para el casamiento de su prima. Su mamá compró una tela celeste y lo cosió a máquina durante una semana. En la fiesta, varias personas le preguntaron dónde lo había comprado.",
+      "questions": [
+        {
+          "text": "¿Para qué fiesta era el vestido?",
+          "options": [
+            "Para un cumpleaños",
+            "Para un casamiento",
+            "Para un bautismo"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿De qué color era la tela?",
+          "options": [
+            "Rosa",
+            "Blanca",
+            "Celeste"
+          ],
+          "answer": 2,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "title": "La plaza de los gorriones",
+      "body": "Todas las mañanas, Ernesto se sentaba en el mismo banco de la plaza y les tiraba miguitas a los gorriones. Con el tiempo, los pájaros lo reconocían y se acercaban apenas llegaba.",
+      "questions": [
+        {
+          "text": "¿Qué les daba Ernesto a los pájaros?",
+          "options": [
+            "Semillas de girasol",
+            "Miguitas",
+            "Agua"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Qué pasó con el tiempo?",
+          "options": [
+            "Se mudó de barrio",
+            "Cambió de banco",
+            "Los pájaros lo reconocían"
+          ],
+          "answer": 2,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "title": "El carnaval del barrio",
+      "body": "En febrero, la calle se llenaba de murgas y agua. Los chicos preparaban bombitas desde temprano y los vecinos sacaban las sillas a la vereda para ver pasar el corso. Nadie se enojaba si terminaba mojado.",
+      "questions": [
+        {
+          "text": "¿En qué mes era el carnaval?",
+          "options": [
+            "Febrero",
+            "Julio",
+            "Diciembre"
+          ],
+          "answer": 0,
+          "level": 1
+        },
+        {
+          "text": "¿Qué sacaban los vecinos a la vereda?",
+          "options": [
+            "Sillas",
+            "Faroles",
+            "Mesas"
+          ],
+          "answer": 0,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "title": "La radionovela",
+      "body": "A las cuatro de la tarde, la casa se quedaba en silencio. La tía Elsa subía el volumen de la radio para escuchar la radionovela. Si alguien hablaba durante el capítulo, le hacía un gesto para que se callara.",
+      "questions": [
+        {
+          "text": "¿A qué hora empezaba la radionovela?",
+          "options": [
+            "Al mediodía",
+            "A las ocho de la noche",
+            "A las cuatro de la tarde"
+          ],
+          "answer": 2,
+          "level": 1
+        },
+        {
+          "text": "¿Qué hacía la tía si alguien hablaba?",
+          "options": [
+            "Se iba a otra habitación",
+            "Le hacía un gesto para que se callara",
+            "Apagaba la radio"
+          ],
+          "answer": 1,
+          "level": 3
+        }
+      ]
+    },
+    {
+      "title": "Las cartas del servicio militar",
+      "body": "Cuando Jorge hizo el servicio militar en el sur, escribía una carta por semana a su novia Nélida. Ella guardaba cada sobre en una caja de lata. Cincuenta años después, sus nietos las leyeron en voz alta.",
+      "questions": [
+        {
+          "text": "¿A quién le escribía Jorge?",
+          "options": [
+            "A su hermano",
+            "A su novia Nélida",
+            "A su mamá"
+          ],
+          "answer": 1,
+          "level": 1
+        },
+        {
+          "text": "¿Dónde guardaba Nélida las cartas?",
+          "options": [
+            "En una caja de lata",
+            "En un libro",
+            "En un cajón"
+          ],
+          "answer": 0,
+          "level": 2
+        }
+      ]
     }
   ],
   "bio": [
@@ -1749,7 +2879,27 @@
     "Lo que me gusta enseñar",
     "Un día en el campo o la ciudad",
     "Un deseo para el futuro",
-    "Una enseñanza que quiero compartir"
+    "Una enseñanza que quiero compartir",
+    "Cómo era mi casa de la infancia",
+    "El día de mi casamiento o una gran fiesta",
+    "Mi maestra o maestro favorito",
+    "Un olor que me trae recuerdos",
+    "Lo que hacíamos los domingos en familia",
+    "Una travesura de chico o chica",
+    "Cómo conocí a alguien muy importante",
+    "Una receta que me enseñaron",
+    "El primer sueldo y en qué lo gasté",
+    "Una película o programa que me encantaba",
+    "Un mundial o un partido inolvidable",
+    "Mi primera casa propia",
+    "Un vecino o vecina que recuerdo",
+    "Algo que aprendí de mis padres",
+    "Un día de mucha alegría",
+    "Un oficio que admiro",
+    "Los carnavales de mi juventud",
+    "Un animal que fue parte de mi familia",
+    "Algo de lo que me siento orgulloso u orgullosa",
+    "Lo que les diría a los jóvenes de hoy"
   ],
   "mandalas": [
     {
